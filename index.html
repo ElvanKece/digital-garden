@@ -1,46 +1,124 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="nl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="jouw naam" />
-    <meta name="color-scheme" content="dark light" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The World Of Gaming</title>
+   <link rel="stylesheet" href="css/normal.css">
+</head>
+<body>
 
-    <title>Digital garden van ...</title>
-    <link rel="stylesheet" href="./css/normal.css" />
+<header>
+    <h2>The World Of Gaming</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#kaart">Gamewerelden</a>
+        <a href="#impact">Impact</a>
+        <a href="#concept">Over de website</a>
+    </nav>
+</header>
 
-    <!-- Voeg jouw eigen domein toe in data-page -->
-    <script
-      data-page="https://example.com"
-      src="./scripts/main.js"
-      defer
-    ></script>
-  </head>
-  <body>
-    <header>
-      <h1>Digital garden van Elvan</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="https://github.com/account/repo">Learning Log</a></li>
-        </ul>
-      </nav>
-    </header>
+<section class="hero" id="home">
+    <h1>The World Of Gaming</h1>
+    <p>Op deze website laat ik een paar games zien die ieder hun eigen wereld hebben.</p>
+    <a href="#kaart" class="button">Bekijk de games</a>
+</section>
 
-    <main>
-      <article>
-        <h2>Een titel</h2>
+<section id="kaart">
+    <h2>Verschillende gamewerelden</h2>
+    <p class="intro">Klik op de naam van een game om er iets meer over te lezen.</p>
 
-        <p>Alinea...</p>
-      </article>
+    <div class="map">
+        <div class="route"></div>
 
-      <article>
-        <h2>Nog een titel</h2>
+        <details class="game game1">
+            <summary>The Last Of Us</summary>
+            <div class="info">
+                <h3>The Last Of Us</h3>
+                <p>In deze game zie je veel verlaten gebouwen en steden. Dat geeft de wereld een bijzondere en soms spannende sfeer.</p>
+                <p>Genre: survival en avontuur</p>
+            </div>
+        </details>
 
-        <p>Nog een alinea...</p>
-      </article>
-    </main>
+        <details class="game game2">
+            <summary>Life After</summary>
+            <div class="info">
+                <h3>Life After</h3>
+                <p>In LifeAfter probeer je te overleven. Je verzamelt spullen, bouwt een basis en je kunt ook met andere spelers op pad gaan.</p>
+                <p>Genre: survival en multiplayer</p>
+            </div>
+        </details>
 
-    <footer></footer>
-  </body>
+        <details class="game game3">
+            <summary>World Of Warcraft</summary>
+            <div class="info">
+                <h3>World Of Warcraft</h3>
+                <p>World Of Warcraft speelt zich af in een fantasiewereld. Je komt er onder andere magie, kastelen en allerlei bijzondere wezens tegen.</p>
+                <p>Genre: fantasie en avontuur</p>
+            </div>
+        </details>
+
+        <details class="game game4">
+            <summary>Uncharted</summary>
+            <div class="info">
+                <h3>Uncharted</h3>
+                <p>In Uncharted ga je op avontuur en zoek je naar oude plekken en verborgen schatten. De omgeving bestaat uit jungles, tempels en ruïnes.</p>
+                <p>Genre: actie en avontuur</p>
+            </div>
+        </details>
+
+        <p class="map-text">Volg de route en ontdek de games</p>
+    </div>
+</section>
+
+<section id="impact">
+    <h2>Wat kun je van gamen leren?</h2>
+    <p>Gamen is leuk voor ontspanning, maar soms ontwikkel je ook vaardigheden.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Samenwerken</h3>
+            <p>In sommige games moet je samenwerken met andere spelers om een missie succesvol te voltooien.</p>
+        </div>
+
+        <div class="card">
+            <h3>Problemen oplossen</h3>
+            <p>Je moet zelf uitzoeken hoe je een missie haalt of hoe je eventueel verder kunt komen.</p>
+        </div>
+
+        <div class="card">
+            <h3>Creativiteit</h3>
+            <p>Bij bepaalde games kun je zelf dingen bouwen of een methode bedenken hoe je iets aanpakt.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="concept">
+    <h2>Waarom ik deze website heb gemaakt</h2>
+    <p>
+        Ik heb deze website gemaakt om een paar verschillende games te laten verkennen op een creatieve manier.
+        Ik heb gekozen voor een kaart, omdat bezoekers dan zelf nieuwsgierig worden om erop te klikken.
+        Tijdens het klikken krijgen ze informatie over de game.
+    </p>
+</section>
+
+<footer>
+    <p>The World Of Gaming</p>
+</footer>
+
+<div class="leaves">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+</body>
 </html>
