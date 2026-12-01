@@ -575,3 +575,56 @@ html:has(input[value="light-theme"]:checked) .leaves span:nth-child(6) {
 html:has(input[value="light-theme"]:checked) .leaves span:nth-child(4) {
     background-color: #C49A5A;
 }
+
+.contact-section {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 35px;
+    background: var(--section);
+    color: var(--color);
+    border-radius: 16px;
+}
+
+.contact-section h2 {
+    text-align: center;
+}
+
+.contact-section p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+.contact-section label {
+    display: block;
+    margin: 18px 0 8px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-sizing: border-box;
+    font: inherit;
+}
+
+.contact-section textarea {
+    resize: vertical;
+}
+
+.contact-section button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: var(--button);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-section button:hover {
+    opacity: 0.85;
+}
