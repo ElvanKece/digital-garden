@@ -378,3 +378,200 @@ opacity: 0.8;
 }
 
 
+
+html {
+    color-scheme: light;
+
+    --background: #F3EBDD;
+    --header: #DEDCC6;
+    --section: #E4DFC9;
+    --color: #393F30;
+    --heading: #526044;
+    --accent: #A17A3D;
+    --button: #8A9362;
+    --map: #C9CEAC;
+    --border: #9B9875;
+    --leaves: #A17A3D;
+}
+
+
+@media (prefers-color-scheme: dark) {
+    html:not(:has(input[value="light-theme"]:checked)):not(:has(input[value="dark-theme"]:checked)) {
+        color-scheme: dark;
+
+        --background: #10121d;
+        --header: #0c0e17;
+        --section: #191c2b;
+        --color: #f4f0e7;
+        --heading: #fff0c5;
+        --accent: #e9c66f;
+        --button: #e9c66f;
+        --map: #252b42;
+        --border: #51452c;
+        --leaves: #c58b35;
+    }
+}
+
+
+html:has(input[value="dark-theme"]:checked) {
+    color-scheme: dark;
+
+    --background: #10121d;
+    --header: #0c0e17;
+    --section: #191c2b;
+    --color: #f4f0e7;
+    --heading: #fff0c5;
+    --accent: #e9c66f;
+    --button: #e9c66f;
+    --map: #252b42;
+    --border: #51452c;
+    --leaves: #c58b35;
+}
+
+html:has(input[value="light-theme"]:checked) {
+    color-scheme: light;
+}
+
+
+body {
+    background-color: var(--background);
+    color: var(--color);
+}
+
+header {
+    background-color: var(--header);
+    border-bottom-color: var(--border);
+}
+
+header h2,
+section h2 {
+    color: var(--heading);
+}
+
+nav a {
+    color: var(--color);
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.hero {
+    background: linear-gradient(
+        var(--background),
+        var(--section)
+    );
+}
+
+.hero h1 {
+    color: var(--heading);
+}
+
+.button {
+    background-color: var(--button);
+    color: var(--background);
+}
+
+.map {
+    border-color: var(--border);
+    background:
+        radial-gradient(circle at 15% 75%, #9871d144, transparent 30%),
+        radial-gradient(circle at 80% 20%, #c9c66f22, transparent 30%),
+        linear-gradient(135deg, var(--map), var(--background));
+}
+
+.route {
+    background-color: var(--accent);
+    box-shadow: 0 0 15px var(--accent);
+}
+
+.game summary {
+    background-color: var(--section);
+    color: var(--heading);
+    border-color: var(--accent);
+}
+
+.game summary::before {
+    border-color: var(--accent);
+    background-color: var(--background);
+}
+
+.game summary:hover,
+.game[open] summary {
+    color: var(--accent);
+    box-shadow: 0 0 12px #9b987566;
+}
+
+.game summary:hover::before,
+.game[open] summary::before {
+    background-color: var(--accent);
+}
+
+.info {
+    background-color: var(--section);
+    border-color: var(--accent);
+    color: var(--color);
+}
+
+.info h3,
+.card h3 {
+    color: var(--heading);
+}
+
+.map-text {
+    color: var(--heading);
+}
+
+.card,
+#concept {
+    background-color: var(--section);
+    color: var(--color);
+}
+
+footer {
+    background-color: var(--header);
+    color: var(--heading);
+}
+
+
+.leaves span {
+    background-color: var(--leaves);
+}
+
+
+
+
+.theme-toggle {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.theme-toggle label {
+    cursor: pointer;
+    color: var(--color);
+    border: 1px solid var(--border);
+    padding: 8px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.theme-toggle label:hover {
+    background-color: var(--accent);
+    color: var(--background);
+}
+
+.theme-toggle input {
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+html:has(input[value="light-theme"]:checked) .leaves span:nth-child(2),
+html:has(input[value="light-theme"]:checked) .leaves span:nth-child(6) {
+    background-color: #78845A;
+}
+
+html:has(input[value="light-theme"]:checked) .leaves span:nth-child(4) {
+    background-color: #C49A5A;
+}
