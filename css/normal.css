@@ -1,387 +1,7 @@
-body {
-margin: 0;
-background-color: #10121d;
-color:#f4f0e7;
-font-family:Arial, sans-serif;
-line-height:1.7;
-}
 
-header {
-background-color: #0c0e17;
-border-bottom: 1px solid #51452c;
-padding: 20px 5%;
-display: flex;
-justify-content:space-between;
-align-items:center ;
-}
-
-header h2 {
-color:#e9c66f;
-font-family: Georgia, serif;
-}
-
-nav a {
-color: #f4f0e7;
-text-decoration: none;
-margin-left: 18px;
-}
-
-nav a:hover {
-color: #e9c66f;
-}
-.hero {
-text-align: center;
-padding: 120px 20px;
-background: linear-gradient(#10121d, #191c2b);
-}
-
-.hero h1 {
-color: #e9c66f;
-font: 45px Georgia, serif;
-}
-
-.button {
-  display: inline-block;
-  background-color: #e9c66f;
-  color: #10121d;
-  text-decoration: none;
-  padding: 12px 20px;
-  border-radius: 5px;
-}
-
-section h2 {
-  color: #fff0c5;
-  font-family: Georgia, serif;
-}
-
-.map {
-position: relative;
-  max-width: 1100px;
-  width: 90%;
-  height: 550px;
-  margin:30px auto 0;
-  border: 1px solid #c9c66f;
-  border-radius: 12px;
-  overflow: hidden;
-  background:
-  radial-gradient(circle at 15% 75%, #9871d144, transparent 30%),
-  radial-gradient(circle at 80% 20%, #c9c66f22, transparent 30%),
-  linear-gradient(135deg, #252b42, #10121d); 
-} 
-
-.route {
-  position: absolute;
-  width: 75%;
-  height: 5px;
-  top: 48%;
-  left: 12%;
-  background-color:#e9c66f ;
-  border-radius: 10px;
-  transform: rotate(-25deg);
-  box-shadow: 0 0 15px #e9c66f;
-}
-
-.game summary {
-display: flex;
-align-items: center;
-gap: 10px;
-width: max-content;
-padding: 9px 14px;
-color: #fff0c5;
-background-color: #191c2b;
-border: 1px solid #e9c66f;
-border-radius: 25px;
-cursor: pointer;
-list-style-type: none;
-white-space:nowrap;
-} 
-
-.game summary::before {
-content: "";
-width: 14px;
-height: 14px;
-border: 2px solid #e9c66f;
-border-radius: 50%;
-background-color: #10121d;
-flex-shrink: 0;
-}
-.game summary:hover,
-.game[open] summary {
-color: #e9c66f;
-box-shadow: 0 0 12px #e9c66f55;
-}
-
-.game summary:hover::before,
-.game[open] summary::before {
-    background-color: #e9c66f;
-}
-
-.game {
-    position: absolute;
-}
-.game1 {
-  left: 7%;
-  top: 72%;
-}
-.game2 {
-  left: 32%;
-  top: 48%;
-}
-.game3 {
-  left: 59%;
-  top: 28%;
-}
-.game4 {
-  left: 80%;
-  top: 9%;
-}
-
-.game4 summary {
-  flex-direction: row-reverse;
-}
-.info {
-  position: absolute;
-  top: calc(100% + 10px);
-  left: 0;
-  width: 210px;
-  padding: 15px;
-  background-color: #191c2b;
-  border: 1px solid #e9c66f;
-  border-radius: 10px;
-  z-index: 5;
-  text-align: left;
-  white-space: normal;
-  box-shadow: 0 5px 20px #0008;
-}
-
-.info h3  {
-color: #e9c66f;
-margin-top: 0
-}
-.game1 .info,
-.game2 .info {
-  top: auto;
-  bottom: calc(100% + 10px);
-}
-.game4 .info {
-left: auto;
-right: 0;
-}
-.map-text {
-position: absolute;
-bottom: 12px;
-left:20px;
-color: #e9c66f;
-font-size: 12px;
-letter-spacing: 12px;
-}
-.cards {
-display: flex;
-gap: 20px;
-}
-.card {
-flex: 1;
-padding:20px;
-background-color: #191c2b;
-border-radius: 8px;
-}
-.card h3 {
-color: #e9c66f;
-}
-#concept {
-background-color: #191c2b
-}
-footer {
-background-color: #0c0e17;
-text-align: center;
-padding: 25px;
-color: #e9c66f
-}
-.leaves {
-position: fixed;
-inset: 0;
-width: 100%;
-height: 100%;
-overflow: hidden;
-pointer-events: none;
-z-index: 100;
-}
-.leaves span {
-position: absolute;
-top: -40px;
-left: var(--left);
-width: 16px;
-height: 22px;
-background-color: #c58b35;
-border-radius: 2px 100% 2px 100%;
-opacity: 0.8;
-  transform: rotate(45deg);
-  animation: falling var(--speed) linear infinite;
-  animation-delay: var(--delay);
-}
-
-.leaves span:nth-child(1) {
-  --left: 5%;
-  --speed: 10s;
-  --delay: 0s;
-}
-
-.leaves span:nth-child(2) {
-  --left: 10%;
-  --speed: 13s;
-  --delay: 3s;
-  background-color: #9871d1;
-}
-.leaves span:nth-child(3) {
-    --left: 32%;
-    --speed: 11s;
-    --delay: 1s;
-}
-
-.leaves span:nth-child(4) {
-    --left: 48%;
-    --speed: 15s;
-    --delay: 5s;
-    background-color: #e9c66f;
-}
-
-.leaves span:nth-child(5) {
-    --left: 65%;
-    --speed: 12s;
-    --delay: 2s;
-}
-
-.leaves span:nth-child(6) {
-    --left: 78%;
-    --speed: 14s;
-    --delay: 4s;
-    background-color: #9871d1;
-}
-
-.leaves span:nth-child(7) {
-    --left: 90%;
-    --speed: 9s;
-    --delay: 6s;
-}
-
-.leaves span:nth-child(8) {
-    --left: 55%;
-    --speed: 16s;
-    --delay: 7s;
-}
-
-
-@keyframes falling {
-    0% {
-        top: -40px;
-        transform: translateX(0) rotate(0deg);
-    }
-
-    50% {
-        transform: translateX(70px) rotate(180deg);
-    }
-
-    100% {
-        top: 105vh;
-        transform: translateX(-40px) rotate(360deg);
-    }
-}
-
-
-@media (max-width: 700px) {
-    header {
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    nav a {
-        margin: 5px;
-        font-size: 14px;
-    }
-
-    .hero {
-        padding: 80px 15px;
-    }
-
-    .hero h1 {
-        font-size: 30px;
-    }
-
-    section {
-        padding: 45px 5%;
-    }
-
-    .cards {
-        flex-direction: column;
-    }
-
-    .map {
-        height: 600px;
-    }
-
-    .route {
-        width: 85%;
-        left: 7%;
-    }
-
-    .game summary {
-        font-size: 11px;
-        padding: 7px 9px;
-        gap: 6px;
-    }
-
-    .game summary::before {
-        width: 11px;
-        height: 11px;
-    }
-
-  .game {
-    position: absolute;
-}
-
-.game1 {
-    left: 7%;
-    top: 72%;
-}
-
-.game2 {
-    left: 32%;
-    top: 48%;
-}
-
-.game3 {
-    left: 59%;
-    top: 28%;
-}
-
-.game4 {
-    left: 80%;
-    top: 9%;
-}
-
-    .info {
-        width: 155px;
-        padding: 10px;
-        font-size: 12px;
-    }
-
-    .map-text {
-        font-size: 10px;
-    }
-}
-
-
-@media (prefers-reduced-motion: reduce) {
-    .leaves {
-        display: none;
-    }
-}
-
-
-
+/* Licht modus*/
 html {
     color-scheme: light;
-
     --background: #F3EBDD;
     --header: #DEDCC6;
     --section: #E4DFC9;
@@ -394,11 +14,18 @@ html {
     --leaves: #A17A3D;
 }
 
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--color);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
 
+/* Dark modus */
 @media (prefers-color-scheme: dark) {
     html:not(:has(input[value="light-theme"]:checked)):not(:has(input[value="dark-theme"]:checked)) {
         color-scheme: dark;
-
         --background: #10121d;
         --header: #0c0e17;
         --section: #191c2b;
@@ -412,10 +39,8 @@ html {
     }
 }
 
-
 html:has(input[value="dark-theme"]:checked) {
     color-scheme: dark;
-
     --background: #10121d;
     --header: #0c0e17;
     --section: #191c2b;
@@ -432,133 +57,260 @@ html:has(input[value="light-theme"]:checked) {
     color-scheme: light;
 }
 
-
-body {
-    background-color: var(--background);
-    color: var(--color);
-}
-
+/* De header met de navigatie */
 header {
-    background-color: var(--header);
-    border-bottom-color: var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: var(--header);
+    border-bottom: 1px solid var(--border);
 }
 
-header h2,
-section h2 {
+header h2, section h2 {
     color: var(--heading);
+    font-family: Georgia, serif;
 }
 
 nav a {
     color: var(--color);
+    text-decoration: none;
+    margin-left: 18px;
 }
 
 nav a:hover {
     color: var(--accent);
 }
 
+/* Hero */
 .hero {
-    background: linear-gradient(
-        var(--background),
-        var(--section)
-    );
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(var(--background), var(--section));
 }
 
 .hero h1 {
     color: var(--heading);
+    font: 45px Georgia, serif;
 }
 
 .button {
-    background-color: var(--button);
+    display: inline-block;
+    padding: 12px 20px;
+    background: var(--button);
     color: var(--background);
+    text-decoration: none;
+    border-radius: 5px;
 }
 
+/* IMPACT EN KAARTEN */
+#impact, #concept {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+}
+
+#impact { background: var(--background); }
+
+.section-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: 100%;
+    max-width: 68rem;
+    margin: 0 auto;
+}
+
+.section-content h2, .section-content > p,
+#concept h2, #concept p {
+    margin: 0;
+}
+
+.intro { line-height: 1.7; }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.card {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: .75rem;
+    min-width: 0;
+    padding: 1.5rem;
+    background: var(--section);
+    color: var(--color);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+}
+
+.card h3, .info h3 {
+    margin: 0;
+    color: var(--heading);
+}
+
+.card p {
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* De hele idee/concept */
+#concept {
+    max-width: 27rem;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    background: var(--section);
+    color: var(--color);
+}
+
+#concept .section-content {
+    gap: 1.25rem;
+    background: var(--section);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#concept p { line-height: 1.8; }
+
+/* Gamekaart verticaal maken */
 .map {
-    border-color: var(--border);
+    position: relative;
+    width: 90%;
+    max-width: 520px;
+    height: 900px;
+    margin: 30px auto 0;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: visible;
     background:
         radial-gradient(circle at 15% 75%, #9871d144, transparent 30%),
         radial-gradient(circle at 80% 20%, #c9c66f22, transparent 30%),
         linear-gradient(135deg, var(--map), var(--background));
 }
 
+/* De route */
 .route {
-    background-color: var(--accent);
+    position: absolute;
+    width: 5px;
+    height: 78%;
+    top: 10%;
+    left: 50%;
+    background: var(--accent);
+    border-radius: 10px;
+    transform: rotate(25deg);
     box-shadow: 0 0 15px var(--accent);
 }
 
+/* Posities van de games */
+.game {
+    position: absolute;
+    z-index: 2;
+}
+
+.game1 { left: 7%; top: 82%; }
+.game2 { left: 48%; top: 60%; }
+.game3 { left: 7%; top: 38%; }
+.game4 { left: 48%; top: 16%; }
+.game4 summary { flex-direction: row-reverse; }
+
+/* Knoppen van de kaart */
 .game summary {
-    background-color: var(--section);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: max-content;
+    padding: 9px 14px;
     color: var(--heading);
-    border-color: var(--accent);
+    background: var(--section);
+    border: 1px solid var(--accent);
+    border-radius: 25px;
+    cursor: pointer;
+    list-style: none;
+    white-space: nowrap;
 }
 
-.game summary::before {
-    border-color: var(--accent);
-    background-color: var(--background);
-}
-
-.game summary:hover,
-.game[open] summary {
+.game summary:hover, .game[open] summary {
     color: var(--accent);
     box-shadow: 0 0 12px #9b987566;
 }
 
+.game summary::before {
+    content: "";
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    background: var(--background);
+    flex-shrink: 0;
+}
+
 .game summary:hover::before,
 .game[open] summary::before {
-    background-color: var(--accent);
+    background: var(--accent);
 }
 
+/* Informatie van de vensters */
 .info {
-    background-color: var(--section);
-    border-color: var(--accent);
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    width: 210px;
+    padding: 15px;
+    box-sizing: border-box;
+    background: var(--section);
     color: var(--color);
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    z-index: 5;
+    text-align: left;
+    white-space: normal;
+    box-shadow: 0 5px 20px #0008;
 }
 
-.info h3,
-.card h3 {
-    color: var(--heading);
+.game1 .info, .game2 .info {
+    top: auto;
+    bottom: calc(100% + 10px);
+}
+
+.game4 .info {
+    left: auto;
+    right: 0;
 }
 
 .map-text {
+    position: absolute;
+    bottom: 12px;
+    left: 15px;
     color: var(--heading);
+    font-size: 12px;
+    letter-spacing: 2px;
 }
 
-.card,
-#concept {
-    background-color: var(--section);
-    color: var(--color);
-}
-
-footer {
-    background-color: var(--header);
-    color: var(--heading);
-}
-
-
-.leaves span {
-    background-color: var(--leaves);
-}
-
-
-
-
+/* Knoppen van de thema */
 .theme-toggle {
     display: flex;
-    gap: 8px;
     align-items: center;
+    gap: 8px;
 }
 
 .theme-toggle label {
-    cursor: pointer;
+    padding: 8px 12px;
     color: var(--color);
     border: 1px solid var(--border);
-    padding: 8px 12px;
     border-radius: 20px;
+    cursor: pointer;
     white-space: nowrap;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .theme-toggle label:hover {
-    background-color: var(--accent);
+    background: var(--accent);
     color: var(--background);
 }
 
@@ -569,14 +321,18 @@ footer {
 
 html:has(input[value="light-theme"]:checked) .leaves span:nth-child(2),
 html:has(input[value="light-theme"]:checked) .leaves span:nth-child(6) {
-    background-color: #78845A;
+    background: #78845A;
 }
 
 html:has(input[value="light-theme"]:checked) .leaves span:nth-child(4) {
-    background-color: #C49A5A;
+    background: #C49A5A;
 }
 
+/* Contactformulier */
 .contact-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
     max-width: 650px;
     margin: 60px auto;
     padding: 35px;
@@ -585,22 +341,18 @@ html:has(input[value="light-theme"]:checked) .leaves span:nth-child(4) {
     border-radius: 16px;
 }
 
-.contact-section h2 {
+.contact-section h2, .contact-section p {
     text-align: center;
 }
 
-.contact-section p {
-    text-align: center;
-    line-height: 1.6;
-}
+.contact-section p { line-height: 1.6; }
 
 .contact-section label {
     display: block;
     margin: 18px 0 8px;
 }
 
-.contact-section input,
-.contact-section textarea {
+.contact-section input, .contact-section textarea {
     width: 100%;
     padding: 12px;
     border: 1px solid var(--border);
@@ -609,22 +361,131 @@ html:has(input[value="light-theme"]:checked) .leaves span:nth-child(4) {
     font: inherit;
 }
 
-.contact-section textarea {
-    resize: vertical;
-}
+.contact-section textarea { resize: vertical; }
 
 .contact-section button {
     width: 100%;
     margin-top: 20px;
     padding: 14px;
-    border: none;
-    border-radius: 8px;
     background: var(--button);
     color: white;
+    border: none;
+    border-radius: 8px;
     font-size: 16px;
     cursor: pointer;
 }
 
-.contact-section button:hover {
-    opacity: 0.85;
+.contact-section button:hover { opacity: .85; }
+
+/* VALLENDE BLAAADJES */
+.leaves {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 100;
+}
+
+.leaves span {
+    position: absolute;
+    top: -40px;
+    left: var(--left);
+    width: 16px;
+    height: 22px;
+    background: var(--leaves);
+    border-radius: 2px 100% 2px 100%;
+    opacity: .8;
+    transform: rotate(45deg);
+    animation: falling var(--speed) linear infinite;
+    animation-delay: var(--delay);
+}
+
+.leaves span:nth-child(1) { --left: 5%; --speed: 10s; --delay: 0s; }
+.leaves span:nth-child(2) { --left: 10%; --speed: 13s; --delay: 3s; background: #9871d1; }
+.leaves span:nth-child(3) { --left: 32%; --speed: 11s; --delay: 1s; }
+.leaves span:nth-child(4) { --left: 48%; --speed: 15s; --delay: 5s; background: #e9c66f; }
+.leaves span:nth-child(5) { --left: 65%; --speed: 12s; --delay: 2s; }
+.leaves span:nth-child(6) { --left: 78%; --speed: 14s; --delay: 4s; background: #9871d1; }
+.leaves span:nth-child(7) { --left: 90%; --speed: 9s; --delay: 6s; }
+.leaves span:nth-child(8) { --left: 55%; --speed: 16s; --delay: 7s; }
+
+@keyframes falling {
+    0% { top: -40px; transform: translateX(0) rotate(0deg); }
+    50% { transform: translateX(70px) rotate(180deg); }
+    100% { top: 105vh; transform: translateX(-40px) rotate(360deg); }
+}
+
+/* FOOTER */
+footer {
+    padding: 25px;
+    background: var(--header);
+    color: var(--heading);
+    text-align: center;
+}
+
+/* voor tablet-modus */
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+}
+
+/* MOBIEL */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a { margin: 5px; font-size: 14px; }
+    .hero { padding: 80px 15px; }
+    .hero h1 { font-size: 30px; }
+    section { padding: 45px 5%; }
+}
+
+
+@media (max-width: 600px) {
+    .cards { grid-template-columns: 1fr; }
+    .map { width: 95%; height: 850px; }
+
+    .game1 { left: 4%; top: 82%; }
+    .game2 { left: 42%; top: 60%; }
+    .game3 { left: 4%; top: 38%; }
+    .game4 { left: 42%; top: 16%; }
+
+    .game summary {
+        font-size: 11px;
+        padding: 7px 9px;
+        gap: 6px;
+    }
+
+    .game summary::before {
+        width: 11px;
+        height: 11px;
+    }
+
+    .game2 .info {
+        left: auto;
+        right: 0;
+    }
+
+    .info { width: 185px; padding: 10px; font-size: 12px; }
+    .map-text { font-size: 10px; letter-spacing: 1px; }
+}
+
+
+/* MINDER ANIMATIE */
+@media (prefers-reduced-motion: reduce) {
+    .leaves { display: none; }
 }
