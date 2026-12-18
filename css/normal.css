@@ -1,3 +1,12 @@
+@font-face {
+    font-family: "Playfair Display";
+    src: url("../fonts/PlayfairDisplay-VariableFont_wght.ttf") format("truetype");
+font-weight: 400 900;
+font-style: normal;
+}
+
+
+
 
 /* Licht modus*/
 html {
@@ -80,8 +89,9 @@ header {
 /* De knoppen krijgen een eigen kleur en lettertype */
 header h2, section h2 {
     color: var(--heading);
-    font-family: Georgia, serif;
+    font-family: 'Playfair Display', serif;
 }
+
 /* De navigatielinks krijgen een tekstkleur en geen onderstreping */
 nav a {
     color: var(--color);
@@ -105,7 +115,7 @@ Linear-gradient maakt een kleurverloop in de achtergrond.*/
 /* de Hoofdtitel krijgt een grotere lettertype en een serif-lettertype */
 .hero h1 {
     color: var(--heading);
-    font: 45px Georgia, serif;
+    font: 45px 'Playfair Display', serif;
 }
 /* De link wordt vormgegeven als een knop.
 Inline-block maakt het mogelijk om padding toe te voegen.
@@ -642,3 +652,4 @@ outline: 3px solid var(--accent);
 outline-offset: 4px;
 }
 
+/* Songtekst vormgeven met grid */

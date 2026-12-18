@@ -1,0 +1,56 @@
+@font-face {
+    font-family: Seraphs;
+    src: url(fonts/SeraphsVF.woff2) format("woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+background: #d9cfba;
+display: flex;
+justify-content: center;
+}
+
+/* poster */
+.poster {
+width: 100%;
+max-width: 900px;
+aspect-ratio: 1184/1250;
+background:#eee4d0;
+color:#292820;
+positon: relative;
+overflow:hidden;
+font-family: "Seraphs", serif;
+}
+
+.header {
+position: absolute;
+top:2.3%;
+left: 12%;
+right:12%;
+display: flex;
+align-items: center;
+gap: 20px;
+font-size:clamp(10px,1.7vw,19px);
+font-weight: bold;
+letter-spacing: 3px;
+}
+
+.header span,
+.footer span{
+flex: 1;
+height: 1px;
+background: #292820
+}
+
+.title-area {
+position: absolute;
+top: 5%;
+left: 22%;
+}

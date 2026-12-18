@@ -228,3 +228,16 @@ Donderdag :
 Ik heb commentaar toegevoegd aan mijn code.
 Ik heb de skiplink toegevoegd die alleen zichtbaar is als je je verteller aanzet 
 ![alt text](<huiswerk screenshots/skiplink.png>)
+
+Vrijdag: Ik heb feedback gekregen en ik moet nog voor sprint 2 een schets maken
+
+Maandag: Ik heb 10 schetsen gemaakt van de opdracht play the rules en wij hebben een artikel lezen en dat samengevat.
+![alt text](<huiswerk screenshots/14053.jpg>)
+![alt text](<huiswerk screenshots/14052.jpg>)
+
+Dinsdag 15-12-2026
+Ik heb het artikel gelezen en samengevat Wat als huiswerk is opgegeven
+Ik heb van mijn schets een deel (de html) van de digitale versie gemaakt.
+
+Woensdag 16-12-2026
+
